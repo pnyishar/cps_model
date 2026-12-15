@@ -9,7 +9,8 @@ This repository contains the code and the computed outputs behind the paper. Eve
 | `run_all.py` | Main pipeline. It covers data preprocessing, system identification (A_d, B_d, c), the LQR controller, six attack simulations, metrics (peak, RMS, recovery, R), zonotope reachability (δ̄) and the dependency graph. Writes to `results/`. |
 | `results/` | Outputs of `run_all.py`: Figs. 3–6 (PNG at 300 dpi and PDF), Tables 1–3 (CSV), `matrices.json` and `run_details.json`. |
 | `revision/` | Revision analyses (T0–T8): model uncertainty, attack magnitude and duration, Δ sensitivity, δ̄ robustness, graph weighting, ablation, and the second-session check on SWaT.A12. |
-| `revision/outputs/` | Outputs of the revision scripts (JSON, CSV tables, `workflow.png`). |
+| `revision/run_plc.py` | PLC-logic comparison (Reviewer A, comment 10). It infers the hysteresis switching rules from the 2021 session, simulates a rule-based PLC and the LQR loop on two plant models (the identified linear model and the calibrated mass-balance model), and repeats the attack analysis for all four combinations. |
+| `revision/outputs/` | Outputs of the revision scripts (JSON, CSV tables, `workflow.png`). Files from `run_plc.py` start with `plc_`. |
 | `requirements.txt` | Exact package versions used. |
 
 ## Data (not included)
@@ -55,6 +56,7 @@ Then run the steps in order:
 4. `.venv/bin/python revision/build_tables.py` — builds the revision tables.
 5. `.venv/bin/python revision/build_report.py` — writes the full revision report, `revision_results.md`. It is generated locally and not committed; it includes the list of known issues and assumptions (§10).
 6. `.venv/bin/python revision/workflow_figure.py` — writes `revision/outputs/workflow.png`.
+7. `.venv/bin/python revision/run_plc.py` — PLC-logic comparison (Tables T-P1 to T-P6, Figs. F-P1 to F-P3). Needs `revision/outputs/revision_results.json` from step 2. Takes about 90 s. It also writes the report `revision/outputs/plc_results.md`, which is generated locally and not committed; its last section lists the assumptions and limitations of the PLC model.
 
 All randomness is seeded, so a rerun reproduces every number exactly:
 - Monte Carlo seeds 1000–1019 (`numpy.random.default_rng`);
@@ -67,6 +69,7 @@ Notes:
 - `run_all.py --upto 3` stops after identification and the LQR checks.
 - `run_all.py --no-offset` uses the identification equation (Eq. 8) without the constant offset term c.
 - The revision scripts import functions from `run_all.py`; they never call its `main()` and never write to `results/`.
+- `run_plc.py` first checks that the LQR loop on the identified model reproduces the baseline (spoofing peak 0.918, R 0.857) and stops if it does not.
 
 ## Where to find each result
 
@@ -77,3 +80,4 @@ Notes:
 | Identified matrices, LQR gain, normalization, Δ | `results/matrices.json` |
 | Per-seed metrics, reachability data, graph weights | `results/run_details.json` |
 | Sensitivity (Table 4), ablation (Table 5), second session | `revision/outputs/*.csv` and `*.json`; full report via step 5 (`revision_results.md`) |
+| PLC-logic comparison: inferred switching rules, closed-loop validation, attack impact, rankings, onset-phase sensitivity | `revision/outputs/plc_TP*.csv`, `plc_results.json`, `plc_FP1_validation.png`, `plc_FP2_levels_attacks.png`, `plc_FP3_commands_attacks.png`; full report via step 7 (`plc_results.md`) |

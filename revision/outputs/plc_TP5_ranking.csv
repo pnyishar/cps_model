@@ -1,0 +1,13 @@
+Measure,Attack,LQR / Plant L value,LQR / Plant L rank,LQR / Plant M value,LQR / Plant M rank,PLC / Plant L value,PLC / Plant L rank,PLC / Plant M value,PLC / Plant M rank
+excess time outside alarm band (s),DoS zero,0.0,1,0.0,1,-584.3,5,-381.7,5
+excess time outside alarm band (s),DoS hold,0.0,1,0.0,1,724.3,2,1112.25,2
+excess time outside alarm band (s),FDI 0.3,0.0,1,0.0,1,512.35,4,1012.15,4
+excess time outside alarm band (s),FDI 0.8,0.0,1,0.0,1,517.35,3,1018.55,3
+excess time outside alarm band (s),Bias (a) ON,0.0,1,0.0,1,1604.95,1,2275.7,1
+excess time outside alarm band (s),Spoofing,0.0,1,0.0,1,-1062.15,6,-1063.05,6
+max level excursion beyond no-attack envelope (mm),DoS zero,6.035040873028788,3,6.043065098966548,4,0.9634614527352483,6,2.1368154515819073,5
+max level excursion beyond no-attack envelope (mm),DoS hold,12.372243290083077,2,8.757870097778977,2,450.3729832859675,1,450.22907682458316,1
+max level excursion beyond no-attack envelope (mm),FDI 0.3,0.2261120540358604,6,0.2764049073191245,6,87.71371633749587,4,93.79007914215148,4
+max level excursion beyond no-attack envelope (mm),FDI 0.8,0.6681982529760944,5,1.0122038363106696,5,243.04842813543746,3,254.1166225570853,3
+max level excursion beyond no-attack envelope (mm),Bias (a) ON,2.571764145096279,4,8.409610271970939,3,298.4453067854489,2,318.2201232458714,2
+max level excursion beyond no-attack envelope (mm),Spoofing,51.55618410949361,1,40.93246466230541,1,1.2276068991407982,5,1.0786597050330329,6

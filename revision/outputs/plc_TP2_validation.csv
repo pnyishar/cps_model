@@ -1,0 +1,9 @@
+Source,"LIT101 period, peaks (s)","LIT101 period, mid-crossings (s)",LIT101 min / max (mm),LIT101 free-run fit %,"LIT301 period, peaks (s)","LIT301 period, mid-crossings (s)",LIT301 min / max (mm),LIT301 free-run fit %,Switches/h MV101 / P101 / MV201
+recorded,2018 ± 0 (n=1),2667 ± 0 (n=1),493.1 / 821.9,—,2802 ± 0 (n=1),2638 ± 0 (n=1),791.3 / 1012.5,—,2.091 / 2.787 / 2.787
+LQR / Plant L,NOT COMPUTED (< 2 peaks),NOT COMPUTED (< 2 crossings),502.6 / 729.3,8.519,NOT COMPUTED (< 2 peaks),NOT COMPUTED (< 2 crossings),898.8 / 926.5,-0.556,— (continuous command)
+LQR / Plant M,NOT COMPUTED (< 2 peaks),NOT COMPUTED (< 2 crossings),502.6 / 729.3,8.485,NOT COMPUTED (< 2 peaks),NOT COMPUTED (< 2 crossings),898.8 / 926.5,-0.703,— (continuous command)
+PLC / Plant L,2728 ± 0 (n=1),2743 ± 0 (n=1),492.6 / 855.5,77.542,2707 ± 0 (n=1),2633 ± 0 (n=1),793.3 / 1009.3,95.328,2.091 / 2.787 / 2.787
+PLC / Plant M,2717 ± 0 (n=1),2583 ± 0 (n=1),494.8 / 811.4,78.839,1822 ± 0 (n=1),2581 ± 0 (n=1),795.9 / 1001.2,83.696,2.091 / 2.787 / 2.787
+"recorded, full session (17,221 s)",2741 ± 450 (n=5),2741 ± 38 (n=5),491.1 / 824.5,—,2745 ± 125 (n=5),2737 ± 54 (n=5),790.9 / 1012.7,—,2.509 / 2.718 / 2.718
+"PLC / Plant L, full session (in-sample)",2731 ± 38 (n=5),2749 ± 54 (n=5),492.4 / 856.9,—,2742 ± 502 (n=5),2739 ± 41 (n=5),793.2 / 1009.5,—,2.509 / 2.718 / 2.718
+"PLC / Plant M, full session (in-sample)",2721 ± 19 (n=5),2724 ± 18 (n=5),494.4 / 818.3,—,2727 ± 20 (n=5),2727 ± 20 (n=5),795.9 / 1000.6,—,2.509 / 2.718 / 2.718

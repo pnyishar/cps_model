@@ -1,0 +1,7 @@
+Onset offset (s),State at k = 600 (seed 1000),Worst by excursion,Worst by excess time,Rank of spoofing (excursion),Rank of DoS hold (excursion),τ-b vs LQR / Plant L (excursion)
+0,"MV101=1, P101=0, LIT101 736.1, LIT301 999.2",DoS hold,Bias (a) ON,6,1,-0.067
+460,"MV101=0, P101=0, LIT101 813.3, LIT301 996.1",Bias (a) ON,Bias (a) ON,4,4,-0.447
+920,"MV101=0, P101=0, LIT101 815.1, LIT301 959.6",Bias (a) ON,Bias (a) ON,6,4,-0.552
+1380,"MV101=0, P101=1, LIT101 801.6, LIT301 800.7",FDI 0.8,FDI 0.8,6,4,-0.333
+1840,"MV101=0, P101=1, LIT101 581.7, LIT301 862.4",DoS hold,DoS hold,4,1,0.333
+2300,"MV101=1, P101=1, LIT101 596.1, LIT301 935.6",DoS hold,DoS hold,6,1,-0.276

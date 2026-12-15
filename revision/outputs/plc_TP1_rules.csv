@@ -1,0 +1,13 @@
+Window,Actuator,Trigger,On threshold (mm) or lag (s),Off threshold (mm) or lag (s),Events on/off,% consistent,Verdict
+training,MV101,LIT101 (H1),"≤ 495.4 [494.6, 495.9]","≥ 809.9 [807.9, 810.7]",5/4,100.0,H1 holds
+training,P101,LIT301 (H2),"≤ 796.6 [795.6, 797.3]","≥ 1000.3 [999.1, 1000.8]",5/4,100.0,H2 holds
+training,MV201,P101 command (H3),"lag -1 s [-2, 0]","lag 9 s [8, 11]",5/4,100.0,"H3 holds (opens with P101, closes after it)"
+training,P101 stop,LIT101 low-low (H4),—,no P101 stop below 500 mm (lowest at a stop: 714.1),0/4,—,H4: 0 events; LL limit not observable (min LIT101 491.1 mm)
+training,P301,LIT301 (H5 test),1010.9 (level already there 885–910 s),989.9 (LIT301 rising),4/4,0.0,H5 holds: P301 is not switched by LIT301/LIT101 (corr -0.748 / -0.489 is cycle coupling)
+training,P301,LIT401 (rule supported),"≤ 802.0 [800.0, 803.2]","≥ 995.4 [992.4, 996.6]",4/4,100.0,"LIT401 800/1000 mm hysteresis (corr -0.158); P301 is replayed, not modelled"
+validation,MV101,LIT101 (H1),"≤ 496.0 [496.0, 496.0]","≥ 810.9 [809.1, 812.6]",1/2,100.0,H1 holds
+validation,P101,LIT301 (H2),"≤ 795.3 [795.1, 795.5]","≥ 1000.8 [1000.7, 1000.8]",2/2,100.0,H2 holds
+validation,MV201,P101 command (H3),"lag 0 s [-1, 0]","lag 8 s [8, 9]",2/2,100.0,"H3 holds (opens with P101, closes after it)"
+validation,P101 stop,LIT101 low-low (H4),—,no P101 stop below 500 mm (lowest at a stop: 707.6),0/2,—,H4: 0 events; LL limit not observable (min LIT101 493.1 mm)
+validation,P301,LIT301 (H5 test),1011.0 (level already there 827–865 s),983.8 (LIT301 rising),2/2,0.0,H5 holds: P301 is not switched by LIT301/LIT101 (corr -0.749 / -0.473 is cycle coupling)
+validation,P301,LIT401 (rule supported),"≤ 806.2 [805.6, 806.8]","≥ 986.0 [984.4, 987.7]",2/2,75.0,"LIT401 800/1000 mm hysteresis (corr -0.203); P301 is replayed, not modelled"

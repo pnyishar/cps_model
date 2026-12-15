@@ -1,0 +1,6 @@
+Attack,LQR,PLC
+DoS (zero input),u = 0 on all 4 inputs,"MV101, P101, MV201 = 0 (closed/off)"
+DoS (hold last value),u = u[599],"MV101, P101, MV201 held at their k = 599 values"
+Actuator FDI 0.3 / 0.8,"u + A·sin(2πk/120), A = 0.3 / 0.8, all 4 inputs",actuator = 1 − PLC command for the first 36 / 96 s of each 120 s period starting at k = 600
+Bias injection 0.5,u + 0.5 on all 4 inputs,"(a) MV101, P101, MV201 forced 1 (open/on); (b) forced 0 (closed/off). Variant (b) is identical to DoS zero by construction"
+Sensor spoofing 0.5,+0.5 on all 4 measurements (z-units),"+0.5σ on the readings: FIT101 +0.975, LIT101 +55.308, FIT201 +0.655, LIT301 +36.974 (mm or m³/h)"

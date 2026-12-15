@@ -1,0 +1,5 @@
+Combination,LIT101 min / max (mm),LIT301 min / max (mm),"Seconds outside band, k = 600…2999 (LIT101 / LIT301)",First crossing s (LIT101 / LIT301)
+LQR / Plant L,715.9 / 745.1,915.3 / 935.0,0 / 0,none / none
+LQR / Plant M,715.5 / 746.0,915.5 / 935.2,0 / 0,none / none
+PLC / Plant L,488.7 / 901.9,788.3 / 1030.8,1488 / 843,56 ± 17 / 0 ± 0
+PLC / Plant M,493.4 / 856.9,794.9 / 1023.8,1095 / 561,69 ± 19 / 57 ± 127

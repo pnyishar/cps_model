@@ -1,0 +1,13 @@
+Measure,Comparison,PLC bias variant,Kendall τ-b,p
+excess time,LQR / Plant L vs LQR / Plant M,—,undefined (all six LQR / Plant L values tied at 0 s),—
+excess time,LQR / Plant L vs PLC / Plant L,(a) ON,undefined (all six LQR / Plant L values tied at 0 s),—
+excess time,LQR / Plant L vs PLC / Plant L,(b) OFF,undefined (all six LQR / Plant L values tied at 0 s),—
+excess time,LQR / Plant L vs PLC / Plant M,(a) ON,undefined (all six LQR / Plant L values tied at 0 s),—
+excess time,LQR / Plant L vs PLC / Plant M,(b) OFF,undefined (all six LQR / Plant L values tied at 0 s),—
+excess time,PLC / Plant L vs PLC / Plant M,(a) ON,1.000,0.003
+max excursion,LQR / Plant L vs LQR / Plant M,—,0.867,0.017
+max excursion,LQR / Plant L vs PLC / Plant L,(a) ON,0.067,1.000
+max excursion,LQR / Plant L vs PLC / Plant L,(b) OFF,0.000,1.000
+max excursion,LQR / Plant L vs PLC / Plant M,(a) ON,-0.067,1.000
+max excursion,LQR / Plant L vs PLC / Plant M,(b) OFF,-0.276,0.444
+max excursion,PLC / Plant L vs PLC / Plant M,(a) ON,0.867,0.017

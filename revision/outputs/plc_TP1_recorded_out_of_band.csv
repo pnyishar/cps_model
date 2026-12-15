@@ -1,0 +1,7 @@
+Window,Tank,Seconds below L,Seconds above H,Samples,% of time outside band
+training,LIT101,201,6099,12055,52.3
+training,LIT301,340,3681,12055,33.4
+validation,LIT101,40,2735,5166,53.7
+validation,LIT301,156,1746,5166,36.8
+session,LIT101,241,8834,17221,52.7
+session,LIT301,496,5427,17221,34.4
